@@ -25,7 +25,7 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-TOKEN = os.getenv('9225332461:AAHe7iA0Jp8PlW18NOOz8NKj2HVKB56wg4Q')
+TOKEN = os.getenv('9225332461:AAHbdthm8O1CZBz-VjHZ_zTFl6XoYJjGd-s')
 OWNER_ID_STR = os.getenv('906955662')
 ADMIN_ID_STR = os.getenv('9069556621')
 YOUR_USERNAME = os.getenv('@harmful_guy')
